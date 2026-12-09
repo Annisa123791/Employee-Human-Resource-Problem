@@ -5,7 +5,7 @@ Business Dashboard ini dibuat menggunakan **Google Looker Studio** untuk membant
 
 ### Dashboard Visualization
 **Tools:** Google Looker Studio
-**Dashboard:** Jaya Jaya Maju Employees Dashboard
+**Dashboard:** Jaya Jaya Maju Employees 
 [Dashboard](https://datastudio.google.com/reporting/4c090acc-024a-4304-b7ce-b8948b4aaa61')
 
 ### Dashboard Components
