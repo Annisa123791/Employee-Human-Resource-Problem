@@ -12,7 +12,6 @@ Business Dashboard ini dibuat menggunakan **Google Looker Studio** untuk membant
 Dashboard terdiri dari beberapa visualisasi utama yang dikelompokkan berdasarkan karakteristik dan kondisi karyawan.
 
 #### 1. Employee Demographics
-
 Bagian ini menyajikan gambaran demografi karyawan berdasarkan tiga kategori :
 - **Gender:** Menampilkan distribusi karyawan berdasarkan jenis kelamin. Mayoritas karyawan adalah laki-laki sebesar 58.6%, sedangkan perempuan sebesar 41.4%.
 - **Marital Status:** Menunjukkan status pernikahan karyawan, dengan mayoritas berstatus Married sebesar 43.9%, Single sebesar 33.3%, dan Divorced sebesar 22.9%.
@@ -25,7 +24,6 @@ Visualisasi ini menggunakan horizontal bar chart untuk menunjukkan jumlah karyaw
 Visualisasi ini menunjukkan distribusi karyawan berdasarkan tingkat keterlibatan mereka dalam pekerjaan (*job involvement*), yang terdiri dari kategori Low, Medium, High, dan Very High. Kategori High memiliki jumlah data karyawan paling banyak. Informasi ini dapat digunakan sebagai bahan evaluasi untuk memahami keterlibatan karyawan serta pentingnya menciptakan lingkungan kerja yang mendukung produktivitas.
 
 #### 4. Work-Life Balance
-
 Visualisasi berbentuk doughnut chart ini menunjukkan distribusi kategori *work-life balance* pada kelompok karyawan dengan status attrition No.
 Hasil visualisasi menunjukkan:
 - High: 61.9%
@@ -38,7 +36,6 @@ Informasi ini memberikan gambaran mengenai kondisi keseimbangan kehidupan kerja 
 Visualisasi ini menggunakan line chart untuk memperlihatkan distribusi karyawan berdasarkan usia dan status attrition, yaitu No dan Yes. Grafik ini membantu perusahaan mengamati pola distribusi attrition berdasarkan kelompok usia serta mengidentifikasi rentang usia yang perlu mendapatkan perhatian lebih dalam strategi retensi karyawan.
 
 #### 6. Job Satisfaction
-
 Visualisasi doughnut chart ini menunjukkan distribusi tingkat kepuasan kerja (*job satisfaction*) pada kelompok karyawan dengan status attrition No.
 Hasil visualisasi menunjukkan:
 - Very High: 34.2%
@@ -55,7 +52,6 @@ Dashboard juga menyediakan tiga indikator utama untuk memberikan gambaran umum m
 | Total Employee Records | 1,058 |
 | Average Years at Company | 7.065 Years |
 | Average Monthly Income | $6,625.95 |
-
 Indikator tersebut memberikan ringkasan mengenai jumlah data karyawan, rata-rata masa kerja, dan rata-rata pendapatan bulanan.
 
 ### Business Insights & Findings
@@ -107,7 +103,7 @@ Dengan memanfaatkan dashboard berbasis data ini, Jaya Jaya Maju diharapkan dapat
 ## Business Dashboard
 [Jaya Jaya Maju Employees Dashboard Video](https://drive.google.com/file/d/1oB0i14fbXVvkO7wpWGdS6aOE3K9hGWKy/view?usp=sharing'), didesain sefektif mungkin untuk memberikan insight kepada para manajer departemen HR terkait attrition rate yang cukup tinggi hingga lebih dari 10%. Dashboard ini juga didesain dengan visualisasi dan pemilihan warna yang inklusif bagi penderita color blind.
 
-![Jaya Jaya Maju Employees Dashboard](https://drive.google.com/file/d/1XO7s6gq3LR-mPPqopOppgNjMSgpblqTi/view?usp=sharing')
+[Jaya Jaya Maju Employees Dashboard Foto](https://drive.google.com/file/d/1XO7s6gq3LR-mPPqopOppgNjMSgpblqTi/view?usp=sharing')
 
 Pada dashboard ini, terdapat 3 kolom, kolom pertama menunjukkan analisis dari distribusi jenis kelamin, status pernikahan, dan tingkat pendidikan yang telah ditempuh para pegawai. Pada kolom kedua menunjukkan grafik analisis attrition rate berdasarkan umur, peran pekerjaan dan keterlibatan pekerjaan. Sedangkan pada kolom ketiga terdapat jumlah attrition rate, rata-rata jumlah tahun berkerja setiap pegawai, rata-rata pendapatan pegawai, dan bubble chart jumlah attrition rate berdasarkan tingkat work life balance dan tingkat kepuasan kerja.
 
