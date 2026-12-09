@@ -82,7 +82,7 @@ Dengan memanfaatkan dashboard berbasis data ini, Jaya Jaya Maju diharapkan dapat
 **Setup environment:**
 1. Clone this Repository
    ```bash
-   git clone https://github.com/aNdr3W03/Employee-Attrition-Problem.git
+   git clone https://github.com/Annisa123791/Employee-Human-Resource-Problem.git
    ```
 
 2. Create Python Virtual Environment
