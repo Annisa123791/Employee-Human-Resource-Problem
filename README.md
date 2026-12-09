@@ -6,7 +6,7 @@ Business Dashboard ini dibuat menggunakan **Google Looker Studio** untuk membant
 ### Dashboard Visualization
 **Tools:** Google Looker Studio
 **Dashboard:** Jaya Jaya Maju Employees 
-[Dashboard](https://datastudio.google.com/reporting/4c090acc-024a-4304-b7ce-b8948b4aaa61')
+[Dashboard](https://datastudio.google.com/reporting/4c090acc-024a-4304-b7ce-b8948b4aaa61)
 
 ### Dashboard Components
 Dashboard terdiri dari beberapa visualisasi utama yang dikelompokkan berdasarkan karakteristik dan kondisi karyawan.
@@ -111,7 +111,7 @@ Pada dashboard ini, terdapat 3 kolom, kolom pertama menunjukkan analisis dari di
 > Dari **pie chart status pernikahan**, pekerja yang telah menikah sebanyak 464 (43.86%), sebanyak 352 (33.27%) pekerja yang belum menikah, dan sebanyak 242 (22.87%) pekerja yang bercerai.  
 > Sedangkan dari **pie chart tingkat pendidikan**, pekerja yang belum kuliah sebanyak 131 (12.38%), pekerja yang sedang kuliah sebanyak 208 (19.66%), pekerja yang sudah sarjana sebesar 410 (38.75%), pekerja yang sudah magister sebesar 276 (26.09%), dan pekerja yang sudah doktor sebesar 33 (3.12%).  
 
-> Berdasarkan **grafik atrrition rate dengan usia**, jumlah pegawai yang melakukan attrition paling banyak terjadi pada usia 19 tahun, dan pada usia dua puluhan dan tiga puluhan. Sedangkan attrition rate paling tinggi terjadi pada usia 31 tahun. Dan pegawai pada usia lima puluhan seperti 53, 54, 57, 59 justru lebih memilih untuk bertahan di perusahaannya.  
+> Berdasarkan usia (Age), secara jumlah absolut karyawan yang paling banyak keluar berada pada usia 31 tahun, yakni 14 dari 49 karyawan (28,57%). Namun, jika dihitung berdasarkan attrition rate (jumlah karyawan keluar dibagi total karyawan pada kelompok usia yang sama), persentase tertinggi justru terjadi pada usia 19 dan 20 tahun, yaitu masing-masing 6 dari 9 karyawan (66,67%). Sementara itu, karyawan berusia 50-an (seperti usia 53, 54, 57, dan 59 tahun) cenderung bertahan di perusahaan.
 > Berdasarkan **grafik attrition rate dengan peran pekerjaan**, jumlah pegawai yang melakukan attrition paling tinggi adalah mereka yang memiliki peran Laboratory Technician, sedangkan yang paling sedikit adalah mereka yang memiliki peran Research Director. Selain itu, pegawai yang memiliki peran Sales Representative memiliki attrition rate yang cukup tinggi yaitu hampir mendekati populasi secara keseluruhan.  
 > Berdasarkan **grafik attrition rate dengan keterlibatan pekerjaan**, pegawai yang memiliki keterlibatan pekerjaan rendah memiliki kecenderungan melakukan attrition yang terlihat jelas mendekati populasi secara keseluruhan.  
 
