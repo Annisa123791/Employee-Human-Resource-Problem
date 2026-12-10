@@ -77,7 +77,7 @@ Dashboard dibuat menggunakan **Google Looker Studio** untuk menyajikan ringkasan
 - **Link dashboard:** [Buka Jaya Jaya Maju Employees Dashboard](https://datastudio.google.com/reporting/4c090acc-024a-4304-b7ce-b8948b4aaa61)
 
 Materi pendukung:
-- [Video Dashboard]()
+- [Video Dashboard](https://youtu.be/Pza6HdpIZos)
 - [Screenshot Dashboard](https://drive.google.com/file/d/1Fx47wHOGo3xcjuROgnlwU9j39v6gYEPk/view?usp=sharing)
 
 Dashboard menyajikan ringkasan karakteristik karyawan, antara lain:
