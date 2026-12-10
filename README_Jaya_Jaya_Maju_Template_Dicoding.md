@@ -62,19 +62,25 @@ pip install -r requirements.txt
 4. Jalankan notebook `Revisi_Submission_1.ipynb` menggunakan Google Colab atau Jupyter Notebook untuk melihat proses analisis secara lengkap.
 5. Untuk melatih model dan menyimpan artefak model secara lokal, jalankan:
 
-```bash
-python train_model.py
-```
+1. Clone this Repository
+   ```bash
+   git clone https://github.com/Annisa123791/Employee-Human-Resource-Problem.git
+   ```
 
-Script akan mengambil dataset dari URL sumber, menjalankan preprocessing dan pelatihan model, mengevaluasi model pada data uji, lalu menyimpan model ke folder `submission_output/models/`.
+2. Create Python Virtual Environment
+   ```bash
+   virtualenv venv
+   ```
 
-6. Untuk melakukan prediksi pada data baru yang memiliki kolom fitur sesuai dataset, jalankan:
+2. Activate the Environment
+   ```bash
+   venv\Scripts\activate
+   ```
 
-```bash
-python predict.py --input data_karyawan_baru.csv
-```
-
-Hasil prediksi akan disimpan sebagai `predictions.csv`. Kolom `EmployeeId` dan `Attrition` (jika tersedia) tidak digunakan sebagai fitur prediksi.
+4. Install All the Requirements Inside "requirements.txt"
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 **Catatan dataset:** Dataset berisi 1.470 baris. Sebanyak 1.058 baris memiliki label `Attrition` dan digunakan untuk analisis attrition serta pemodelan; 412 baris tanpa label dipisahkan dan tidak dianggap sebagai `Attrition = No`.
 
@@ -85,8 +91,8 @@ Dashboard dibuat menggunakan **Google Looker Studio** untuk menyajikan ringkasan
 - **Nama dashboard:** Jaya Jaya Maju Employees
 - **Tools:** Google Looker Studio
 - **Link dashboard:** [Buka Jaya Jaya Maju Employees Dashboard](https://datastudio.google.com/reporting/4c090acc-024a-4304-b7ce-b8948b4aaa61)
-- **Video dashboard:** [Lihat video dashboard](https://drive.google.com/file/d/1oB0i14fbXVvkO7wpWGdS6aOE3K9hGWKy/view?usp=sharing)
-- **Screenshot dashboard:** [Lihat screenshot dashboard](https://drive.google.com/file/d/1XO7s6gq3LR-mPPqopOppgNjMSgpblqTi/view?usp=sharing)
+- **Video dashboard:** [Lihat video dashboard](https://youtu.be/Pza6HdpIZos)
+- **Screenshot dashboard:** [Lihat screenshot dashboard](https://drive.google.com/file/d/1Fx47wHOGo3xcjuROgnlwU9j39v6gYEPk/view?usp=sharing)
 
 Dashboard menyajikan informasi mengenai:
 
